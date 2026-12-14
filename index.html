@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menu paket | Dapur Bu Sari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Dapur Bu Sari</strong>
+    <nav><a href="index.html">Menu paket</a> <a href="pesan.html">Pesan</a> <a href="riwayat.html">Pesanan saya</a></nav>
+  </header>
+  <main>
+    <section class="hero">
+      <h1>Masakan rumahan untuk acara ramai</h1>
+      <p>Pilih paket, tentukan porsi, lalu atur jadwal antar.</p>
+    </section>
+    <section>
+      <h2>Menu paket</h2>
+      <div class="alat">
+        <input type="search" id="cari" placeholder="Cari paket atau lauk" aria-label="Cari paket">
+        <select id="kategori" aria-label="Kategori">
+          <option value="semua">Semua kategori</option>
+          <option value="nasi">Nasi kotak</option>
+          <option value="tumpeng">Tumpeng</option>
+          <option value="snack">Snack box</option>
+        </select>
+      </div>
+      <div id="daftar-paket" class="grid"></div>
+      <p id="kosong" hidden>Paket tidak ditemukan. Coba kata lain.</p>
+    </section>
+  </main>
+  <footer><p>Dapur Bu Sari, katering rumahan. Pesan minimal 2 hari sebelum acara.</p></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

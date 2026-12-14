@@ -1,0 +1,23 @@
+:root { --daun:#1f5c3f; --kunyit:#f2b705; --cabai:#b3261e; --nasi:#f7faf5; --teks:#1c2b22; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:"Trebuchet MS",sans-serif; background:var(--nasi); color:var(--teks); line-height:1.6; }
+header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:16px 5%; background:var(--daun); color:#fff; }
+header strong { font:700 1.4rem Georgia,serif; }
+nav a { color:#fff; margin-right:16px; }
+main { max-width:960px; min-height:70vh; margin:auto; padding:24px 5%; }
+h1, h2 { font-family:Georgia,serif; line-height:1.2; }
+.hero { background:var(--kunyit); padding:40px 24px; border-radius:4px 48px 4px 4px; }
+.hero h1 { font-size:clamp(1.8rem,5vw,3rem); margin:0; }
+.alat { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
+.alat > * { flex:1 1 200px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
+article { background:#fff; border-top:8px solid var(--daun); padding:16px; margin-bottom:8px; }
+.harga { font-weight:bold; color:var(--daun); }
+input, select, textarea { width:100%; padding:10px; font:inherit; border:1px solid #8a9a90; border-radius:4px; }
+label { display:block; margin-top:12px; font-weight:bold; }
+button, .tombol { display:inline-block; background:var(--daun); color:#fff; border:0; border-radius:4px; padding:10px 18px; font:inherit; text-decoration:none; cursor:pointer; }
+button.hapus, #error { color:#fff; background:var(--cabai); }
+#error { list-style-position:inside; padding:8px 12px; }
+#error:empty { display:none; }
+#ringkasan { background:#fff; border:2px dashed var(--daun); padding:12px; margin:16px 0; }
+footer { text-align:center; padding:16px; background:#e3ece5; }

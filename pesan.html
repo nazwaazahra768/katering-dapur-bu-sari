@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesan | Dapur Bu Sari</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <strong>Dapur Bu Sari</strong>
+    <nav><a href="index.html">Menu paket</a> <a href="pesan.html">Pesan</a> <a href="riwayat.html">Pesanan saya</a></nav>
+  </header>
+  <main>
+    <h1>Buat pesanan</h1>
+    <form id="form-pesan" novalidate>
+      <label for="paket">Paket</label>
+      <select id="paket"></select>
+      <label for="porsi">Jumlah porsi (minimal 10)</label>
+      <input type="number" id="porsi" value="10" min="10">
+      <label for="nama">Nama pemesan</label>
+      <input type="text" id="nama">
+      <label for="telepon">Nomor HP</label>
+      <input type="tel" id="telepon" placeholder="08xxxxxxxxxx">
+      <label for="tanggal">Tanggal antar</label>
+      <input type="date" id="tanggal">
+      <label for="jam">Jam antar (07.00 sampai 19.00)</label>
+      <input type="time" id="jam">
+      <label for="alamat">Alamat antar</label>
+      <textarea id="alamat" rows="3"></textarea>
+      <aside id="ringkasan" aria-live="polite"></aside>
+      <ul id="error" role="alert"></ul>
+      <button type="submit">Simpan pesanan</button>
+    </form>
+  </main>
+  <footer><p>Dapur Bu Sari, katering rumahan. Pesan minimal 2 hari sebelum acara.</p></footer>
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
