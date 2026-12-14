@@ -1,23 +1,46 @@
-:root { --daun:#1f5c3f; --kunyit:#f2b705; --cabai:#b3261e; --nasi:#f7faf5; --teks:#1c2b22; }
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Source+Sans+3:wght@400;600&display=swap");
+:root { --daun:#173f35; --kunyit:#e4c275; --cabai:#8c2f26; --latar:#f6f7f5; --teks:#1f2a27; }
 * { box-sizing:border-box; }
-body { margin:0; font-family:"Trebuchet MS",sans-serif; background:var(--nasi); color:var(--teks); line-height:1.6; }
-header { display:flex; flex-wrap:wrap; justify-content:space-between; gap:8px; padding:16px 5%; background:var(--daun); color:#fff; }
-header strong { font:700 1.4rem Georgia,serif; }
-nav a { color:#fff; margin-right:16px; }
-main { max-width:960px; min-height:70vh; margin:auto; padding:24px 5%; }
-h1, h2 { font-family:Georgia,serif; line-height:1.2; }
-.hero { background:var(--kunyit); padding:40px 24px; border-radius:4px 48px 4px 4px; }
-.hero h1 { font-size:clamp(1.8rem,5vw,3rem); margin:0; }
-.alat { display:flex; flex-wrap:wrap; gap:8px; margin-bottom:16px; }
-.alat > * { flex:1 1 200px; }
-.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:16px; }
-article { background:#fff; border-top:8px solid var(--daun); padding:16px; margin-bottom:8px; }
-.harga { font-weight:bold; color:var(--daun); }
-input, select, textarea { width:100%; padding:10px; font:inherit; border:1px solid #8a9a90; border-radius:4px; }
-label { display:block; margin-top:12px; font-weight:bold; }
-button, .tombol { display:inline-block; background:var(--daun); color:#fff; border:0; border-radius:4px; padding:10px 18px; font:inherit; text-decoration:none; cursor:pointer; }
+body { margin:0; font-family:"Source Sans 3",sans-serif; background:var(--latar); color:var(--teks); line-height:1.6; }
+header { position:sticky; top:0; z-index:5; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; padding:14px 5%; background:var(--daun); color:#fff; }
+header strong { font:1.6rem Lora,serif; color:var(--kunyit); }
+nav a { display:inline-block; color:#fff; text-decoration:none; font-weight:700; padding:6px 14px; border-radius:99px; }
+nav a:hover { background:var(--kunyit); color:var(--teks); }
+main { max-width:1000px; min-height:70vh; margin:auto; padding:24px 5%; }
+h1, h2, h3 { font-family:Lora,serif; font-weight:400; line-height:1.2; }
+h2 { font-size:2rem; }
+.hero { background:var(--cabai); color:#fff; text-align:center; padding:56px 24px; border-radius:32px; border-bottom:12px solid var(--kunyit); }
+.hero h1 { font-size:clamp(2rem,6vw,3.5rem); margin:8px 0; }
+.alat { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:24px; }
+.alat > * { flex:1 1 220px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:20px; }
+article { background:#fff; padding:20px; margin-bottom:12px; border:2px solid #f3dca6; border-radius:24px; }
+.grid article { display:flex; flex-direction:column; text-align:center; margin:0; transition:transform .2s, border-color .2s; }
+.grid article:hover { transform:translateY(-6px); border-color:var(--cabai); }
+.grid .tombol { margin-top:auto; }
+.harga { font:1.3rem Lora,serif; color:var(--cabai); }
+form { background:#fff; padding:24px; border-radius:24px; border:2px solid #f3dca6; }
+input, select, textarea { width:100%; padding:12px; font:inherit; background:#fff; border:2px solid #d9c593; border-radius:12px; }
+input:focus, select:focus, textarea:focus { outline:3px solid var(--kunyit); }
+label { display:block; margin-top:14px; font-weight:700; }
+button, .tombol { display:inline-block; background:var(--daun); color:#fff; border:0; border-radius:99px; padding:12px 24px; font:700 1rem "Source Sans 3",sans-serif; text-decoration:none; cursor:pointer; }
+button:hover, .tombol:hover { background:var(--cabai); }
 button.hapus, #error { color:#fff; background:var(--cabai); }
-#error { list-style-position:inside; padding:8px 12px; }
+#error { list-style-position:inside; padding:10px 14px; border-radius:12px; }
 #error:empty { display:none; }
-#ringkasan { background:#fff; border:2px dashed var(--daun); padding:12px; margin:16px 0; }
-footer { text-align:center; padding:16px; background:#e3ece5; }
+#ringkasan { background:var(--kunyit); font-weight:700; padding:16px; border-radius:12px; margin:18px 0; }
+footer { text-align:center; padding:24px; background:var(--daun); color:#fff; }
+@media (prefers-reduced-motion:reduce) { article { transition:none !important; } }
+
+/* Gaya profesional */
+h1, h2, h3, header strong { font-weight:600; }
+header { padding:18px 8%; }
+nav a { border-radius:4px; font-weight:600; }
+.hero { background:var(--daun); text-align:left; padding:72px 48px; border-radius:8px; border-bottom:4px solid var(--kunyit); }
+.hero h1 { max-width:14em; }
+article, form { border:1px solid #dde2df; border-radius:8px; box-shadow:0 2px 8px #173f3510; }
+.grid article { text-align:left; border-top:4px solid var(--daun); }
+.grid article:hover { transform:none; border-color:var(--daun); }
+input, select, textarea { border:1px solid #b9c2be; border-radius:4px; }
+button, .tombol { border-radius:4px; text-align:center; }
+#ringkasan { background:#f4ead2; border-radius:4px; }
